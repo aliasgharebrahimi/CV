@@ -1,5 +1,5 @@
 # Description: Copy this code, run it like this, it will show you the entire system information, from storage space to basic information, network, etc. If you have any questions, let me know, I will answer you as soon as possible.
-
+# Please comment or tag me. Thank you.
 
 # import 
 import platform
